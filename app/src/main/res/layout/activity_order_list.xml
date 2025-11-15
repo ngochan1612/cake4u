@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:background="@color/bg_light"
+    android:padding="16dp"
+    tools:context=".OrderListActivity">
+
+    <!-- Thanh tìm kiếm -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tìm theo mã đơn, tên khách, SĐT">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etSearchOrder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- ChipGroup lọc trạng thái -->
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroupStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:singleSelection="true"
+        android:flexWrap="wrap">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipAll"
+            style="@style/ChipFilter"
+            android:text="Tất cả" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipNew"
+            style="@style/ChipFilter"
+            android:text="Mới" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipProcessing"
+            style="@style/ChipFilter"
+            android:text="Đang làm" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipShipping"
+            style="@style/ChipFilter"
+            android:text="Đang giao" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipDone"
+            style="@style/ChipFilter"
+            android:text="Hoàn thành" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chipCanceled"
+            style="@style/ChipFilter"
+            android:text="Hủy" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- Danh sách đơn hàng -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvOrders"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
