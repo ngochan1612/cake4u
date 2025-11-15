@@ -23,46 +23,14 @@
     </com.google.android.material.textfield.TextInputLayout>
 
     <!-- ChipGroup lọc trạng thái -->
-    <com.google.android.material.chip.ChipGroup
-        android:id="@+id/chipGroupStatus"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:singleSelection="true"
-        android:flexWrap="wrap">
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipAll"
-            style="@style/ChipFilter"
-            android:text="Tất cả" />
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipNew"
-            style="@style/ChipFilter"
-            android:text="Mới" />
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipProcessing"
-            style="@style/ChipFilter"
-            android:text="Đang làm" />
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipShipping"
-            style="@style/ChipFilter"
-            android:text="Đang giao" />
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipDone"
-            style="@style/ChipFilter"
-            android:text="Hoàn thành" />
-
-        <com.google.android.material.chip.Chip
-            android:id="@+id/chipCanceled"
-            style="@style/ChipFilter"
-            android:text="Hủy" />
-    </com.google.android.material.chip.ChipGroup>
 
     <!-- Danh sách đơn hàng -->
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tìm" />
+
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvOrders"
         android:layout_width="match_parent"
