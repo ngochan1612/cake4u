@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5"
+    android:padding="16dp"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="30dp">
+            <ImageButton
+                android:id="@+id/btnBackAdmin"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_back"
+                android:background="?attr/selectableItemBackgroundBorderless"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BẢNG ĐIỀU KHIỂN"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#2196F3"
+                android:layout_centerInParent="true"/>
+        </RelativeLayout>
+
+        <Button
+            android:id="@+id/btnMenuOrder"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="QUẢN LÝ ĐƠN HÀNG"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#0D47A1"
+            android:elevation="6dp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnMenuCustom"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="QUẢN LÝ YÊU CẦU ĐẶT RIÊNG"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#1565C0"
+            android:elevation="6dp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnMenuReport"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="BÁO CÁO DOANH THU CAKE4U"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#1E88E5"
+            android:elevation="6dp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnMenuAdd"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="THÊM SẢN PHẨM MỚI"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#42A5F5"
+            android:elevation="6dp"
+            android:layout_marginBottom="20dp"/>
+
+        <Button
+            android:id="@+id/btnMenuEdit"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="DANH SÁCH SẢN PHẨM"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#90CAF9"
+            android:elevation="6dp"
+            android:layout_marginBottom="20dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="2dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="⚙️ Cấu Hình Trang Chủ"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:layout_marginBottom="10dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="10dp">
+                    <Switch android:id="@+id/swShowSale" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Hiện Giảm Giá"/>
+                    <EditText android:id="@+id/etSalePercent" android:layout_width="60dp" android:layout_height="40dp" android:hint="%" android:inputType="number" android:gravity="center"/>
+                </LinearLayout>
+
+                <Switch android:id="@+id/swShowNew" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Hiện Hàng Mới" android:layout_marginBottom="10dp"/>
+
+                <Button android:id="@+id/btnSaveConfig" android:layout_width="match_parent" android:layout_height="50dp" android:text="Lưu Cấu Hình" android:backgroundTint="#2196F3"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

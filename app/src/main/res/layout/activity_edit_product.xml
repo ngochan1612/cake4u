@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="30dp">
+
+            <ImageButton
+                android:id="@+id/btnBackEdit"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_back" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:text="CHỈNH SỬA SẢN PHẨM"
+                android:textColor="#2196F3"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+            <ImageView
+                android:id="@+id/imgPreviewEdit"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:src="@drawable/logo"
+                android:scaleType="centerCrop"
+                android:background="#EEEEEE"
+                android:layout_gravity="center"/>
+        </FrameLayout>
+
+        <Button
+            android:id="@+id/btnChangeImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ĐỔI ẢNH KHÁC"
+            android:textColor="#FFFFFF"
+            android:layout_gravity="center"
+            android:backgroundTint="#39ADFF"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView android:text="Tên bánh:\n" android:textColor="#000000" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/etEditName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#000000"
+            android:background="@drawable/bg_edittext_custom"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView android:text="Giá bán (VND):\n" android:textColor="#000000" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/etEditPrice"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#000000"
+            android:inputType="numberDecimal"
+            android:background="@drawable/bg_edittext_custom"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView android:text="Danh mục:\n" android:textColor="#000000" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/etEditCat"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:textColor="#000000"
+            android:background="@drawable/bg_edittext_custom"
+            android:layout_marginBottom="15dp"/>
+
+        <TextView android:text="Mô tả chi tiết:\n" android:textColor="#000000" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <EditText
+            android:id="@+id/etEditDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minLines="3"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="15dp"
+            android:paddingBottom="15dp"
+            android:textColor="#000000"
+            android:gravity="top"
+            android:background="@drawable/bg_edittext_custom"
+            android:layout_marginBottom="30dp"/>
+
+        <Button
+            android:id="@+id/btnUpdate"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="LƯU THAY ĐỔI"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#39ADFF"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="XÓA SẢN PHẨM NÀY"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#F44336"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</ScrollView>

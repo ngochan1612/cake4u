@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottom_nav"
+        android:orientation="vertical">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_marginTop="50dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="10dp"
+
+            app:cardCornerRadius="25dp"
+            app:cardElevation="4dp"
+
+            app:cardBackgroundColor="#6EC1FF">
+            <androidx.appcompat.widget.SearchView
+
+                android:id="@+id/searchView"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                app:queryHint="Tìm tên bánh..."
+                app:iconifiedByDefault="false"
+                android:background="@android:color/transparent"
+                app:queryBackground="@android:color/transparent"
+                app:submitBackground="@android:color/transparent"/>
+
+        </androidx.cardview.widget.CardView>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:padding="8dp">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnCatAll"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Tất cả"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#2196F3"
+                    android:layout_marginEnd="8dp"/>
+                <Button
+                    android:id="@+id/btnCatMousse"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Bánh Mousse"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#9E9E9E"
+                    android:layout_marginEnd="8dp"/>
+                <Button
+                    android:id="@+id/btnCatZodiac"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Bánh Kem Cung Hoàng Đạo"
+                    android:textColor="#FFFFFF"
+                    android:backgroundTint="#9E9E9E"
+                    android:layout_marginEnd="8dp"/>
+                <Button
+                    android:id="@+id/btnCatRose"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:textColor="#FFFFFF"
+                    android:text="Bánh Kem Hoa"
+                    android:backgroundTint="#9E9E9E"/>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <GridView
+            android:id="@+id/gvAllProducts"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:numColumns="2"
+            android:horizontalSpacing="4dp"
+            android:verticalSpacing="4dp"
+            android:padding="8dp"
+            android:clipToPadding="false"/>
+    </LinearLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#6EC1FF"
+        app:menu="@menu/menu_bottom"
+        app:labelVisibilityMode="labeled"
+        app:itemIconTint="@color/nav_item_color"
+        app:itemTextColor="@color/nav_item_color" />/>
+</RelativeLayout>

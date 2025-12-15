@@ -1,134 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/root"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/peach_pink"
-    android:padding="20dp">
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#FFFFFF">
 
-    <!-- Logo/illustration (tuỳ chọn) -->
-    <ImageView
-        android:id="@+id/imgCake"
-        android:layout_width="84dp"
-        android:layout_height="84dp"
-        android:contentDescription="@string/app_name"
-        android:src="@drawable/ic_cake"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="36dp"/>
-
+    <!-- Tiêu đề -->
     <TextView
-        android:id="@+id/tvTitle"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:text="Đăng ký"
-        android:textSize="28sp"
+        android:text="Đăng Ký Tài Khoản"
+        android:textSize="30sp"
         android:textStyle="bold"
-        android:textColor="@color/text_primary"
-        app:layout_constraintTop_toBottomOf="@id/imgCake"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="16dp"
-        android:gravity="center"/>
-
-    <!-- Họ tên -->
-    <EditText
-        android:id="@+id/etFullName"
-        android:layout_width="0dp"
-        android:layout_height="56dp"
-        android:background="@drawable/bg_input"
-        android:hint="Họ và tên"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
-        android:inputType="textPersonName"
-        android:textColor="@color/text_primary"
-        android:textColorHint="@color/text_hint"
-        app:layout_constraintTop_toBottomOf="@id/tvTitle"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="20dp"/>
-
-    <!-- Email -->
-    <EditText
-        android:id="@+id/etEmail"
-        android:layout_width="0dp"
-        android:layout_height="56dp"
-        android:background="@drawable/bg_input"
-        android:hint="Email"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
-        android:inputType="textEmailAddress"
-        android:textColor="@color/text_primary"
-        android:textColorHint="@color/text_hint"
-        app:layout_constraintTop_toBottomOf="@id/etFullName"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="12dp"/>
-
-    <!-- Số điện thoại -->
-    <EditText
-        android:id="@+id/etPhone"
-        android:layout_width="0dp"
-        android:layout_height="56dp"
-        android:background="@drawable/bg_input"
-        android:hint="Số điện thoại"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
-        android:inputType="phone"
-        android:textColor="@color/text_primary"
-        android:textColorHint="@color/text_hint"
-        app:layout_constraintTop_toBottomOf="@id/etEmail"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="12dp"/>
-
-    <!-- Mật khẩu -->
-    <EditText
-        android:id="@+id/etPassword"
-        android:layout_width="0dp"
-        android:layout_height="56dp"
-        android:background="@drawable/bg_input"
-        android:hint="Mật khẩu"
-        android:paddingStart="16dp"
-        android:paddingEnd="16dp"
-        android:inputType="textPassword"
-        android:textColor="@color/text_primary"
-        android:textColorHint="@color/text_hint"
-        app:layout_constraintTop_toBottomOf="@id/etPhone"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="12dp"/>
-
-    <!-- Nút Đăng ký -->
-    <com.google.android.material.button.MaterialButton
-        android:id="@+id/btnSignUp"
-        style="@style/Widget.MaterialComponents.Button"
-        android:layout_width="0dp"
-        android:layout_height="56dp"
-        android:insetTop="0dp"
-        android:insetBottom="0dp"
-        android:text="Đăng ký"
-        android:textAllCaps="false"
-        android:textStyle="bold"
-        android:textColor="@android:color/white"
-        android:backgroundTint="@color/leaf_green"
-        app:cornerRadius="16dp"
-        app:layout_constraintTop_toBottomOf="@id/etPassword"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="20dp"/>
-
-    <!-- Footer -->
-    <TextView
-        android:id="@+id/tvLogin"
+        android:textColor="#39ADFF"
+        android:layout_marginBottom="30dp"
         android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Bạn đã có tài khoản? Đăng nhập"
-        android:textColor="@color/text_primary"
-        app:layout_constraintTop_toBottomOf="@id/btnSignUp"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="16dp"/>
-</androidx.constraintlayout.widget.ConstraintLayout>
+        android:layout_height="wrap_content"/>
+
+    <!-- Ô nhập Email -->
+    <EditText
+        android:id="@+id/etRegEmail"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="15dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Ô nhập Mật khẩu -->
+    <EditText
+        android:id="@+id/etRegPass"
+        android:hint="Mật khẩu"
+        android:inputType="textPassword"
+        android:padding="15dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Ô nhập lại Mật khẩu -->
+    <EditText
+        android:id="@+id/etRegConfirm"
+        android:hint="Nhập lại Mật khẩu"
+        android:inputType="textPassword"
+        android:padding="15dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Nút Đăng Ký -->
+    <Button
+        android:id="@+id/btnRegister"
+        android:text="Đăng Ký Ngay"
+        android:textSize="18sp"
+        android:backgroundTint="#ff2400"
+        android:textColor="#FFFFFF"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- Nút quay lại Đăng nhập -->
+    <Button
+        android:id="@+id/btnLoginNavBack"
+        android:text="Đã có tài khoản? Đăng nhập"
+        style="?android:attr/borderlessButtonStyle"
+        android:textColor="#2196F3"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
